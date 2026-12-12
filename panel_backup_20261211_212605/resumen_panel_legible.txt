@@ -1,0 +1,52 @@
+==================================================
+ RESUMEN DEL PANEL (barra de escritorio) - CINNAMON
+ Fecha: 2026-12-11 21:26:16
+==================================================
+
+[1] POSICIÓN Y APARIENCIA DEL PANEL
+--------------------------------------------------
+Panel(es) habilitados:
+['1:0:bottom']
+Altura (px):
+['1:42']
+Autocultar (autohide):
+['1:false']
+Retraso mostrar (ms):
+['1:0']
+Retraso ocultar (ms):
+['1:0']
+Escala texto/iconos:
+true
+
+[2] TAMAÑOS DE ICONOS Y TEXTO POR ZONA (left/center/right)
+--------------------------------------------------
+Iconos:
+'[{"panelId": 1, "left": 0, "center": 0, "right": 24}]'
+Iconos simbólicos:
+'[{"panelId": 1, "left": 28, "center": 28, "right": 16}]'
+Texto:
+'[{"panelId": 1, "left":0.0, "center":0.0, "right":0.0}]'
+
+[3] APPLETS ACTIVADOS Y SU ORDEN (izquierda → derecha)
+--------------------------------------------------
+['panel1:left:0:menu@cinnamon.org:0', 'panel1:left:1:separator@cinnamon.org:1', 'panel1:left:2:grouped-window-list@cinnamon.org:2', 'panel1:right:0:systray@cinnamon.org:3', 'panel1:right:1:xapp-status@cinnamon.org:4', 'panel1:right:2:notifications@cinnamon.org:5', 'panel1:right:3:printers@cinnamon.org:6', 'panel1:right:4:removable-drives@cinnamon.org:7', 'panel1:right:5:keyboard@cinnamon.org:8', 'panel1:right:6:favorites@cinnamon.org:9', 'panel1:right:7:network@cinnamon.org:10', 'panel1:right:8:sound@cinnamon.org:11', 'panel1:right:9:power@cinnamon.org:12', 'panel1:right:10:calendar@cinnamon.org:13', 'panel1:right:11:cornerbar@cinnamon.org:14']
+
+[4] DESKLETS (reloj/accesorios del escritorio)
+--------------------------------------------------
+['analog-clock@cobinja.de:0:1175:25']
+Bloquear desklets:
+false
+
+[5] OTROS AJUSTES RELACIONADOS
+--------------------------------------------------
+Modo edición panel:
+false
+Siguiente id applet:
+15
+Caché applets actualizado:
+0
+
+==================================================
+ Power by agdala
+ Visita: github.com/agdala10
+==================================================

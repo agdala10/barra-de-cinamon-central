@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barra de Cinamon Central | Agdala 2026</title>
+  <meta name="description" content="Barra de Cinamon Central — efectos UI/UX para Linux. Botones magnéticos, split text, partículas y barra centrada. Powered by agdala 2026.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;800&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <canvas id="particles"></canvas>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a href="#" class="logo">CINAMON<span>CENTRO</span></a>
+      <ul class="nav-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#efectos">Efectos</a></li>
+        <li><a href="#linux">Linux</a></li>
+        <li><a href="#cafe">Taza de Café</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="inicio" class="hero">
+      <div class="hero-content">
+        <h1 class="split">
+          <span class="word">Barra</span>
+          <span class="word">de</span>
+          <span class="word">Cinamon</span>
+          <span class="word">Central</span>
+        </h1>
+        <p class="lead">
+          Interfaz moderna, fluida y hecha para <strong>Linux</strong>.
+          Efectos de partículas, texto dividido y botones magnéticos.
+        </p>
+        <div class="hero-actions">
+          <a href="#efectos" class="btn btn-primary magnetic">Ver Efectos</a>
+          <a href="#cafe" class="btn btn-ghost magnetic">Invítame un café</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="barra al centro .png" alt="Barra de Cinamon centrada" class="barra-central">
+      </div>
+    </section>
+
+    <section id="efectos" class="efectos">
+      <div class="container">
+        <h2 class="split section-title">
+          <span class="word">Efectos</span>
+          <span class="word">UI / UX</span>
+        </h2>
+        <p class="section-sub">
+          Lo mejor en animaciones para tu escritorio Linux.
+        </p>
+        <div class="cards">
+          <article class="card">
+            <div class="card-badge">🧲</div>
+            <h3>Botones Magnéticos</h3>
+            <p>Botones que atraen el cursor con suavidad. Diseñados con JavaScript puro y CSS acelerado por GPU.</p>
+            <button class="btn btn-outline magnetic">Probar imán</button>
+          </article>
+          <article class="card">
+            <div class="card-badge">✂️</div>
+            <h3>Split Text</h3>
+            <p>Texto dividido por palabras que se revela con un stagger elegante al cargar la página.</p>
+            <button class="btn btn-outline magnetic">Reiniciar texto</button>
+          </article>
+          <article class="card">
+            <div class="card-badge">✨</div>
+            <h3>Partículas</h3>
+            <p>Sistema de partículas interactivas que siguen al ratón sobre un fondo oscuro estilo terminal Linux.</p>
+            <button class="btn btn-outline magnetic">Activar partículas</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="linux" class="linux">
+      <div class="container">
+        <h2 class="split section-title">
+          <span class="word">Hecho para</span>
+          <span class="word">Linux</span>
+        </h2>
+        <div class="linux-grid">
+          <div class="feature">
+            <h3>🐧 Nativo en tu distro</h3>
+            <p>Funciona perfecto en Ubuntu, Fedora, Arch, Debian y cualquier entorno de escritorio Linux.</p>
+          </div>
+          <div class="feature">
+            <h3>⚡ Rendimiento</h3>
+            <p>CSS moderno y JavaScript ligero, sin dependencias pesadas. Carga instantánea incluso en hardware modesto.</p>
+          </div>
+          <div class="feature">
+            <h3>🖥️ Código abierto</h3>
+            <p>Proyecto abierto para la comunidad Linux. Úsalo, modifícalo y compártelo bajo licencia MIT.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="cafe" class="cafe">
+      <div class="container cafe-card">
+        <div class="cup">☕</div>
+        <h2 class="split">
+          <span class="word">Invítame</span>
+          <span class="word">un</span>
+          <span class="word">café</span>
+        </h2>
+        <p>Apoya este proyecto con una taza de café y sigue creando mejores efectos para Linux.</p>
+        <a href="#" class="btn btn-primary magnetic">☕ Invitar café</a>
+        <p class="small">Powered by <strong>agdala</strong> · 2026</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>✨ Barra de Cinamon Central · Hecho con ❤️ en Linux</p>
+      <p class="powered">Powered by <strong>agdala</strong> · 2026</p>
+      <p class="small">Código abierto · Licencia MIT · <a href="#">Ver en GitHub</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
