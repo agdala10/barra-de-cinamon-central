@@ -217,6 +217,42 @@ body {
   filter: brightness(1.15);
 }
 
+/* Paso 10 a todo el ancho */
+.step-full {
+  grid-column: 1 / -1;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.step-full .step-number {
+  position: static;
+  transform: none;
+  margin-top: 0.2rem;
+  margin-right: 0;
+  flex-shrink: 0;
+}
+
+.step-full > h3 {
+  margin: 0 0 0.75rem 0;
+  padding-top: 0;
+}
+
+.step-full > p {
+  margin-bottom: 1rem;
+  max-width: 700px;
+}
+
+.step-full .run-box {
+  margin-top: 0;
+  max-width: 700px;
+}
+
+.step-full .step-hint {
+  margin-top: auto;
+}
+
 /* Leyenda de imagen */
 .image-caption {
   text-align: center;
