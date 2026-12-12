@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Barra de Cinamon Central | Agdala 2026</title>
-  <meta name="description" content="Barra de Cinamon Central — efectos UI/UX para Linux. Botones magnéticos, split text, partículas y barra centrada. Powered by agdala 2026.">
+  <title>Barra de Cinamon Central — Guía de Configuración GUI para Linux</title>
+  <meta name="description" content="Guía paso a paso de la barra de Cinnamon Central para Linux. Configuración GUI del panel, applets, posición centrada y temas. Powered by agdala 2026.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;800&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
@@ -19,7 +19,8 @@
       <a href="#" class="logo">CINAMON<span>CENTRO</span></a>
       <ul class="nav-links">
         <li><a href="#inicio">Inicio</a></li>
-        <li><a href="#efectos">Efectos</a></li>
+        <li><a href="#gui">Guía GUI</a></li>
+        <li><a href="#applets">Applets</a></li>
         <li><a href="#linux">Linux</a></li>
         <li><a href="#cafe">Taza de Café</a></li>
       </ul>
@@ -31,6 +32,7 @@
 
   <main>
 
+    <!-- HERO -->
     <section id="inicio" class="hero">
       <div class="hero-content">
         <h1 class="split">
@@ -40,74 +42,175 @@
           <span class="word">Central</span>
         </h1>
         <p class="lead">
-          Interfaz moderna, fluida y hecha para <strong>Linux</strong>.
-          Efectos de partículas, texto dividido y botones magnéticos.
+          Guía paso a paso para configurar la barra (panel) de <strong>Cinnamon</strong> en Linux
+          desde la interfaz gráfica (GUI). Sin tocar la terminal si no quieres.
         </p>
         <div class="hero-actions">
-          <a href="#efectos" class="btn btn-primary magnetic">Ver Efectos</a>
-          <a href="#cafe" class="btn btn-ghost magnetic">Invítame un café</a>
+          <a href="#gui" class="btn btn-primary magnetic">Ver Guía GUI</a>
+          <a href="#cafe" class="btn btn-ghost magnetic">Invítame un café ☕</a>
         </div>
       </div>
       <div class="hero-image">
-        <img src="barra al centro .png" alt="Barra de Cinamon centrada" class="barra-central">
+        <img src="barra al centro .png" alt="Barra de Cinnamon centrada en el escritorio" class="barra-central">
+        <p class="image-caption">Barra de Cinamon centrada — configurada desde la GUI de Cinnamon</p>
       </div>
     </section>
 
-    <section id="efectos" class="efectos">
+    <!-- GUI PASO A PASO -->
+    <section id="gui" class="gui">
       <div class="container">
         <h2 class="split section-title">
-          <span class="word">Efectos</span>
-          <span class="word">UI / UX</span>
+          <span class="word">Configuración</span>
+          <span class="word">GUI paso a paso</span>
         </h2>
         <p class="section-sub">
-          Lo mejor en animaciones para tu escritorio Linux.
+          Todo lo que necesitas para dejar la barra de Cinnamon tal como aparece en la imagen.
+        </p>
+
+        <div class="steps">
+          <article class="step">
+            <div class="step-number">01</div>
+            <h3>Abrir la configuración del panel</h3>
+            <p>Haz clic derecho sobre la barra (panel) de Cinnamon y elige <strong>Configurar el panel</strong>. Se abre la ventana de ajustes gráficos del panel.</p>
+            <div class="step-hint">💡 Panel → Configurar el panel</div>
+          </article>
+
+          <article class="step">
+            <div class="step-number">02</div>
+            <h3>Elegir la posición de la barra</h3>
+            <p>En la pestaña <strong>General</strong>, selecciona la posición: <strong>Arriba</strong>, <strong>Abajo</strong>, <strong>Izquierda</strong> o <strong>Derecha</strong>. Para esta guía usamos <strong>Arriba centrada</strong>.</p>
+            <div class="step-hint">📍 General → Posición del panel</div>
+          </article>
+
+          <article class="step">
+            <div class="step-number">03</div>
+            <h3>Ajustar el tamaño y la alineación</h3>
+            <p>Define la <strong>altura del panel</strong> (por ejemplo 30 px) y activa la alineación <strong>centrada</strong> para que los applets se distribuyan al medio de la barra.</p>
+            <div class="step-hint">📐 General → Tamaño y alineación</div>
+          </article>
+
+          <article class="step">
+            <div class="step-number">04</div>
+            <h3>Añadir y quitar applets</h3>
+            <p>Ve a la pestaña <strong>Applets</strong>. Aquí puedes añadir, eliminar o reordenar los elementos de la barra con el mouse (arrastrar y soltar).</p>
+            <div class="step-hint">🧩 Applets → Añadir al panel</div>
+          </article>
+
+          <article class="step">
+            <div class="step-number">05</div>
+            <h3>Configurar el menú principal</h3>
+            <p>Añade el applet <strong>Menú principal</strong>. Haz clic en su ícono de configuración para elegir el estilo, los favoritos y si se muestra el nombre de la distribución.</p>
+            <div class="step-hint">☰ Menú principal → Configurar</div>
+          </article>
+
+          <article class="step">
+            <div class="step-number">06</div>
+            <h3>Applets del sistema</h3>
+            <p>Añade los applets de <strong>Red</strong>, <strong>Sonido</strong>, <strong>Batería</strong> y <strong>Notificaciones</strong>. Cada uno tiene su propio menú de ajustes desde la GUI.</p>
+            <div class="step-hint">⚡ Sistema → Red / Sonido / Batería</div>
+          </article>
+
+          <article class="step">
+            <div class="step-number">07</div>
+            <h3>Espacios de trabajo y ventanas</h3>
+            <p>Incluye el applet <strong>Espacios de trabajo</strong> para cambiar de escritorio y el <strong>Listado de ventanas</strong> para ver las aplicaciones abiertas.</p>
+            <div class="step-hint">🪟 Ventanas → Espacios de trabajo</div>
+          </article>
+
+          <article class="step">
+            <div class="step-number">08</div>
+            <h3>Tema y apariencia de la barra</h3>
+            <p>Desde <strong>Preferencias del sistema → Temas</strong>, elige el tema de escritorio y el tema de los applets para que coincidan con el estilo de tu barra central.</p>
+            <div class="step-hint">🎨 Temas → Apariencia del panel</div>
+          </article>
+
+          <article class="step">
+            <div class="step-number">09</div>
+            <h3>Atajos de teclado</h3>
+            <p>En <strong>Preferencias del sistema → Atajos</strong>, asigna combinaciones para mostrar el menú, abrir el lanzador o alternar el panel si lo quieres ocultar automáticamente.</p>
+            <div class="step-hint">⌨️ Atajos → Panel y menú</div>
+          </article>
+
+          <article class="step">
+            <div class="step-number">10</div>
+            <h3>Guardar y restaurar la configuración</h3>
+            <p>Tu configuración queda guardada en <code>~/.cinnamon</code>. Incluimos el script <code>restaurar_panel_agdala.sh</code> para recuperar la barra si cambias de distro o reinstalas.</p>
+            <div class="step-hint">💾 Backup → restaurar_panel_agdala.sh</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- APPLETS -->
+    <section id="applets" class="applets">
+      <div class="container">
+        <h2 class="split section-title">
+          <span class="word">Applets</span>
+          <span class="word">recomendados</span>
+        </h2>
+        <p class="section-sub">
+          Los complementos que llevan la barra de Cinnamon al siguiente nivel.
         </p>
         <div class="cards">
           <article class="card">
-            <div class="card-badge">🧲</div>
-            <h3>Botones Magnéticos</h3>
-            <p>Botones que atraen el cursor con suavidad. Diseñados con JavaScript puro y CSS acelerado por GPU.</p>
-            <button class="btn btn-outline magnetic">Probar imán</button>
+            <div class="card-badge">🌐</div>
+            <h3>Red</h3>
+            <p>Controla Wi-Fi y Ethernet desde la barra sin abrir configuración adicional.</p>
           </article>
           <article class="card">
-            <div class="card-badge">✂️</div>
-            <h3>Split Text</h3>
-            <p>Texto dividido por palabras que se revela con un stagger elegante al cargar la página.</p>
-            <button class="btn btn-outline magnetic">Reiniciar texto</button>
+            <div class="card-badge">🔊</div>
+            <h3>Sonido</h3>
+            <p>Ajusta volumen, silencia y selecciona dispositivos de salida rápidamente.</p>
           </article>
           <article class="card">
-            <div class="card-badge">✨</div>
-            <h3>Partículas</h3>
-            <p>Sistema de partículas interactivas que siguen al ratón sobre un fondo oscuro estilo terminal Linux.</p>
-            <button class="btn btn-outline magnetic">Activar partículas</button>
+            <div class="card-badge">🔋</div>
+            <h3>Batería</h3>
+            <p>Porcentaje, tiempo restante y modo de ahorro de energía a un clic.</p>
+          </article>
+          <article class="card">
+            <div class="card-badge">📋</div>
+            <h3>Portapapeles</h3>
+            <p>Historial de lo que copias para pegarlo después en cualquier aplicación.</p>
+          </article>
+          <article class="card">
+            <div class="card-badge">🕒</div>
+            <h3>Reloj y calendario</h3>
+            <p>Fecha, hora y eventos del calendario integrado en la barra central.</p>
+          </article>
+          <article class="card">
+            <div class="card-badge">📢</div>
+            <h3>Notificaciones</h3>
+            <p>Centro de alertas del sistema y de aplicaciones directamente en el panel.</p>
           </article>
         </div>
       </div>
     </section>
 
+    <!-- LINUX -->
     <section id="linux" class="linux">
       <div class="container">
         <h2 class="split section-title">
-          <span class="word">Hecho para</span>
-          <span class="word">Linux</span>
+          <span class="word">Por qué</span>
+          <span class="word">Cinnamon en Linux</span>
         </h2>
         <div class="linux-grid">
           <div class="feature">
-            <h3>🐧 Nativo en tu distro</h3>
-            <p>Funciona perfecto en Ubuntu, Fedora, Arch, Debian y cualquier entorno de escritorio Linux.</p>
+            <h3>🐧 Entorno familiar</h3>
+            <p>Cinnamon es el escritorio por defecto de Linux Mint. Barra tradicional, menú de aplicaciones y bandeja del sistema, todo desde la GUI.</p>
           </div>
           <div class="feature">
-            <h3>⚡ Rendimiento</h3>
-            <p>CSS moderno y JavaScript ligero, sin dependencias pesadas. Carga instantánea incluso en hardware modesto.</p>
+            <h3>⚡ Ligero y estable</h3>
+            <p>Funciona muy bien en hardware modesto sin sacrificar efectos visuales ni estabilidad en Ubuntu, Fedora, Debian y derivados.</p>
           </div>
           <div class="feature">
-            <h3>🖥️ Código abierto</h3>
-            <p>Proyecto abierto para la comunidad Linux. Úsalo, modifícalo y compártelo bajo licencia MIT.</p>
+            <h3>🖥️ Totalmente configurable</h3>
+            <p>Cada aspecto de la barra se ajusta gráficamente: posición, tamaño, applets, temas y atajos, sin escribir código.</p>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- CAFE -->
     <section id="cafe" class="cafe">
       <div class="container cafe-card">
         <div class="cup">☕</div>
@@ -116,9 +219,9 @@
           <span class="word">un</span>
           <span class="word">café</span>
         </h2>
-        <p>Apoya este proyecto con una taza de café y sigue creando mejores efectos para Linux.</p>
+        <p>Apoya esta guía de la barra de Cinnamon con una taza de café y sigue creando mejores recursos para Linux.</p>
         <a href="#" class="btn btn-primary magnetic">☕ Invitar café</a>
-        <p class="small">Powered by <strong>agdala</strong> · 2026</p>
+        <p class="small powered">Powered by <strong>agdala</strong> · 2026</p>
       </div>
     </section>
 
@@ -126,7 +229,7 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p>✨ Barra de Cinamon Central · Hecho con ❤️ en Linux</p>
+      <p>✨ Barra de Cinamon Central — Guía de configuración GUI para Linux</p>
       <p class="powered">Powered by <strong>agdala</strong> · 2026</p>
       <p class="small">Código abierto · Licencia MIT · <a href="#">Ver en GitHub</a></p>
     </div>

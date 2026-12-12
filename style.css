@@ -84,6 +84,93 @@ body {
   color: var(--text-muted);
 }
 
+/* Guía GUI paso a paso */
+.gui {
+  padding: 100px 0;
+  position: relative;
+  z-index: 1;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.step {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 2rem 1.5rem;
+  position: relative;
+  transition: transform 300ms ease, border-color 300ms ease, box-shadow 300ms ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.step:hover {
+  transform: translateY(-6px);
+  border-color: var(--accent);
+  box-shadow: var(--shadow);
+}
+
+.step-number {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--accent);
+  color: #fff;
+  font-family: "Outfit", sans-serif;
+  font-weight: 800;
+  font-size: 1.1rem;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  box-shadow: 0 0 15px var(--accent-glow);
+}
+
+.step h3 {
+  font-family: "Outfit", sans-serif;
+  font-size: 1.25rem;
+  margin: 1rem 0 0.75rem;
+  padding-top: 0.5rem;
+}
+
+.step p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.step-hint {
+  margin-top: auto;
+  font-size: 0.8rem;
+  color: var(--accent-2);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+/* Applets cards */
+.applets {
+  padding: 100px 0;
+  background: var(--surface);
+  position: relative;
+  z-index: 1;
+}
+
+/* Leyenda de imagen */
+.image-caption {
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-top: 0.75rem;
+}
+
 /* Botones magnéticos */
 .btn {
   display: inline-flex;
