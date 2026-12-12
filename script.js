@@ -214,6 +214,19 @@
     });
   }
 
+  // ---------- Copiar comando de ejecución ----------
+  function copyCommand(btn) {
+    const code = btn.parentElement.querySelector("code");
+    const text = code.textContent;
+    navigator.clipboard.writeText(text).then(() => {
+      const original = btn.textContent;
+      btn.textContent = "✓ Copiado";
+      setTimeout(() => {
+        btn.textContent = original;
+      }, 1500);
+    });
+  }
+
   // ---------- Inicialización ----------
   document.addEventListener("DOMContentLoaded", () => {
     initSplitText();

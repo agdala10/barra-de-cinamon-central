@@ -134,8 +134,16 @@
           <article class="step">
             <div class="step-number">10</div>
             <h3>Guardar y restaurar la configuración</h3>
-            <p>Tu configuración queda guardada en <code>~/.cinnamon</code>. Descarga el script <code>restaurar_panel_agdala.sh</code> para recuperar la barra si cambias de distro o reinstalas.</p>
+            <p>Tu configuración queda guardada en <code>~/.cinnamon</code>. Puedes descargar el script <code>restaurar_panel_agdala.sh</code> o ejecutarlo directamente desde Internet en tu terminal de Linux.</p>
             <a href="https://github.com/agdala10/barra-de-cinamon-central/raw/main/restaurar_panel_agdala.sh" class="btn btn-primary magnetic" download>⬇ Descargar script de restauración</a>
+            <div class="run-box">
+              <h4>▶ Ejecutar desde la terminal (sin descargar)</h4>
+              <div class="code-wrap">
+                <code>curl -sSL https://raw.githubusercontent.com/agdala10/barra-de-cinamon-central/main/restaurar_panel_agdala.sh | bash</code>
+                <button class="btn-copy" onclick="copyCommand(this)">Copiar</button>
+              </div>
+              <p class="small">⚠️ Revisa el script antes de ejecutarlo. Necesitas permisos de escritura en tu directorio de configuración de Cinnamon.</p>
+            </div>
             <div class="step-hint">💾 Backup → restaurar_panel_agdala.sh</div>
           </article>
         </div>
